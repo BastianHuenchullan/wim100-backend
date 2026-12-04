@@ -108,7 +108,7 @@ URL base por defecto en emulador Android: `http://10.0.2.2:8080/api/`
 # Compilar APK debug
 .\gradlew.bat :app:assembleDebug
 
-# Compilar APK release
+# Compilar APK release firmado
 .\gradlew.bat :app:assembleRelease
 ```
 
@@ -121,11 +121,12 @@ URL base por defecto en emulador Android: `http://10.0.2.2:8080/api/`
 
 ---
 
-## 6. Captura del APK firmado y .jks
+## 6. Ubicación y captura del APK firmado y .jks
+
+- **Archivo Keystore (`.jks`):** `wim100-release.jks` (ubicado en la raíz del repositorio del frontend y configurado en `app/build.gradle.kts` mediante `signingConfigs`).
+- **APK firmado de producción:** `app/release/wim100.apk` (también disponible en la sección *Releases* del repositorio).
 
 ### Keystore generado (`wim100-release.jks`)
-Por seguridad, la llave de firma `.jks` y sus contraseñas se resguardan localmente y no se suben al repositorio público:
-
 ![Keystore wim100-release.jks](docs/evidencia_jks.png)
 
 ### APK firmado de producción (`app/release/wim100.apk`)
